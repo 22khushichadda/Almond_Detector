@@ -1,0 +1,44 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Git exclude any md files as explicitly requested
+*.md
+
+# Weights & trained models
+*.pt
+*.onnx
+*.engine
+runs/
+detect_runs/
+classify_runs/
+
+# Dataset & output folders
+dataset/
+almond_data/
+classification_data/
+cropped_almonds/
+temp_image.jpg
+temp.jpg
+result.jpg
+confusion_matrix.png
+
+# Environment variables & secrets
+.env
+*.pem
+*.key
+*.token
+
+# OS & IDE junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
